@@ -9,6 +9,10 @@
 ## Overview
 A Model Context Protocol (MCP) server implementation that provides database interaction with Snowflake. This server enables running SQL queries via tools and exposes data insights and schema context as resources.
 
+<a href="https://glama.ai/mcp/servers/@tushar3006/MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@tushar3006/MCP/badge" alt="Snowflake Server MCP server" />
+</a>
+
 ---
 
 ## Components
